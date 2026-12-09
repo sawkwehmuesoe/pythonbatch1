@@ -12,14 +12,14 @@ print("Hello Aung Aung")
 
 # **Exponentiation 
 
-print(20+5) # 25
-print(20-5) # 15
-print(20*5) # 100
-print(20/5) # 4.0
+print(20+5)  # 25
+print(20-5)  # 15
+print(20*5)  # 100
+print(20/5)  # 4.0
 print(20//5) # 4
-print(18/5) # 3.6
+print(18/5)  # 3.6
 print(18//5) # 3
-print(20%5) # 0
+print(20%5)  # 0
 
 # => Operators Orecedence (PEMDAS)
 # Parentheses 
