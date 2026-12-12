@@ -107,10 +107,12 @@ print(sumresult(100))
 # msg = f"Hello {inputval}"
 # print(msg) 
 
-firstname = input("Enter First Name = ")
-lastname = input("Enter Last Name = ") 
+# firstname = input("Enter First Name = ")
+# lastname = input("Enter Last Name = ") 
 # fullname = 'Hello %s ' % (firstname,lastname) 
 # fullname = "Hello %s %s" % (firstname,lastname)
-fullname = f"Hello {firstname} {lastname}"
-print(fullname)
+# fullname = f"Hello {firstname} {lastname}"
+# print(fullname)
+
+
 
