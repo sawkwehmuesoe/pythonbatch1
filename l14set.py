@@ -109,3 +109,46 @@ print(set4.symmetric_difference(set3)) # {1, 2, 4, 5, 7}
 
 
 
+# => set comprehension 
+# {expression for item in iterable condition}
+
+                    # 0 to 4
+squares = {x**2 for x in range(5) }
+print(squares) # {0, 1, 4, 9, 16}
+
+# 0 ** 2 = 0
+# 1 ** 2 = 1
+# 2 ** 2 = 4
+# 3 ** 2 = 9
+# 4 ** 2 = 16
+
+
+evens = {x for x in range(10) if x % 2 == 0}
+print(evens) # {0, 2, 4, 6, 8}
+
+
+uniqchars = {char for char in "hello world"}
+print(uniqchars) # {'d', 'l', ' ', 'w', 'h', 'r', 'e', 'o'}
+
+
+numbers = [1,2,2,3,4,7,5,7]
+uniqnumbers = {x for x in numbers}
+print(uniqnumbers) # {1, 2, 3, 4, 5, 7}
+
+
+# => Nested Loops in set comprehension
+
+couplenums = {(x,y) for x in range(3) for y in range(2)}
+print(couplenums) # {(0, 1), (2, 1), (0, 0), (1, 1), (2, 0), (1, 0)}
+
+
+# x takes values 0 to 2 
+# x takes values 0 to 1 
+# x = 0 y = 0  (0,0) 
+# x = 0 y = 1  (0,1) 
+# x = 1 y = 0  (1,0) 
+# x = 1 y = 1  (1,1)
+# x = 2 y = 0  (2,0)  
+# x = 2 y = 1  (2,1)
+
+

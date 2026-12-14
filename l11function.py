@@ -116,3 +116,28 @@ print(sumresult(100))
 
 
 
+# Generator Function
+
+def genfun():
+    yield 1 
+    yield 2 
+    yield 3 
+
+print(genfun()) # <generator object genfun at 0x000001FA43D0A140>
+print(list(genfun())) # [1, 2, 3]
+
+for value in genfun():
+    print(value) # 1 2 3
+
+
+"""
+print("hello sir")
+print("hello sir")
+print("hello sir")
+"""
+
+'''
+print("hello sir")
+print("hello sir")
+print("hello sir")
+'''
