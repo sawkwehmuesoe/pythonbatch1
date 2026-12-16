@@ -143,6 +143,28 @@ color = "Green Color" if gamestatus == True else "Red color"
 print(color) # Red Color
 
 
+# => and or not 
+
+username = "aungaung"
+password = "12345"
+
+inputuser = input("Enter username = ")
+inputpass = input("Enter password = ")
+
+# if username == inputuser and password == inputpass:
+#     print("Welcome Admin")
+# else:
+#     print("Try Again")
+
+# if username == inputuser or password == inputpass:
+#     print("Welcome Admin")
+# else:
+#     print("Try Again")
+
+hascar = False 
+result = not hascar 
+print(f"result is = {result}") # result is = True
+
 
 #Comparison Operators 
 # == Equal 
@@ -166,3 +188,9 @@ print(color) # Red Color
 # 5. Function with multi Return Values 
 # 6. Lambda Function (Anonymous Function)
 
+
+#Logical Operators 
+
+# and 
+# or 
+# not 

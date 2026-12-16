@@ -125,4 +125,26 @@ index = 0
 
 while index < len(paints):
     print(paints[index])
-    index += 1
+    index += 1 
+
+
+# => break continue 
+
+while True:
+    username = input("Enter username = ")
+    if(username == "aungaung"):
+        break
+    else:
+        continue 
+
+# => and not 
+
+initnum = False 
+
+while not initnum:
+    luckynum = input("Enter your lucky number = ")
+    if(luckynum.isdigit() and int(luckynum) > 0):
+        initnum = True 
+        print(f"Your lucky number is {luckynum}")
+    else:
+        print("Invalid Number")

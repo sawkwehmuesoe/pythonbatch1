@@ -158,3 +158,55 @@ print(getdata) # ChainMap({'name': 'Aye Aye'}, {'city': 'Yangon'})
 print(getdata['name']) # Aye Aye
 print(getdata['city']) # Yangon
 
+
+# => array (from collections module)
+
+from array import array 
+
+myarrs = array('i',[10,20,30,40])
+print(myarrs)  
+
+getlength = len(myarrs)
+print(getlength) # array('i', [10, 20, 30, 40])
+
+print(myarrs[0]) # 10
+print(myarrs[2]) # 30
+
+myarrs.append(50)
+print(myarrs) # array('i', [10, 20, 30, 40, 50]) 
+
+print(myarrs.index(50)) # 4 
+
+print(myarrs.count(20)) # 1
+
+myarrs.insert(1,100)
+print(myarrs) # array('i', [10, 100, 20, 30, 40, 50])
+
+myarrs.remove(30)
+print(myarrs) # array('i', [10, 100, 20, 40, 50])
+
+for value in myarrs:
+    print(value)
+
+myarrs.reverse()
+print(myarrs) # array('i', [50, 40, 20, 100, 10])
+
+
+
+
+# => queue (from collections module)
+
+from queue import Queue 
+
+qone = Queue()  # Queue(0) mean infinite size
+qone.put(400)
+qone.put(100)
+qone.put(300)
+
+print(qone.get()) # 4000 get after remove data 
+print(qone.get()) # 100 
+print(qone.get()) # 300
+
+
+
+
