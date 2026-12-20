@@ -79,16 +79,20 @@ print(20 in fornumbers) # True
 print(50 in fornumbers) # False
 
 
+sayhi = "Hello Friend"
+print(set(sayhi))
+
+
 set3 = {1,2,3,6,7}
 set4 = {3,4,6,5}
 
 # Union Combines ( | )
 print(set3 | set4) # {1, 2, 3, 4, 5, 6}
-
-
+print(set3.union(set4)) # {1, 2, 3, 4, 5, 6}
 
 # Intersection ( & )
 print(set3 & set4) # {3, 6} 
+print(set3.intersection(set4)) # {3, 6} 
 
 
 # Difference ( - ) 

@@ -134,3 +134,21 @@ print(greeting[1]) # Su Su
 val1,val2 = greeting;
 print(val1) # Hello
 print(val2) # Su Su
+
+
+# list() , create a new list 
+
+greeting = "Hello Sir"
+print(list(greeting));
+
+# => zip(,) , iterables (such as lists, tuples,string)
+
+arrone = ["10","20","30"]
+arrtwo = ["hi","hello","bye"]
+
+createzip = zip(arrone,arrtwo)
+print(createzip) # <zip object at 0x000001729C7F7C40>
+
+covertolist = list(createzip)
+print(covertolist) # [('10', 'hi'), ('20', 'hello'), ('30', 'bye')]
+
