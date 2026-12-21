@@ -1,0 +1,3 @@
+Hello Sir! 
+This is Pyrhon Batch 1 zoom class. 
+How to read file in python programming language. 

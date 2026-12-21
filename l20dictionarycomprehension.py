@@ -22,8 +22,10 @@ keys = ["fullname","age","city","country"]
 values = ["Yamon Oo",25,"Mandalay","Myanmar"] 
 
 resultdict = {keys[x]:values[x] for x in range(len(keys))}
-
 print(resultdict) # {'fullname': 'Yamon Oo', 'age': 25, 'city': 'Mandalay', 'country': 'Myanmar'}
+
+combinedict = {key:val for key,val in zip(keys,values)}
+print(combinedict)
 
 
 # => modifying values in a dictionary 
@@ -43,5 +45,3 @@ charcount = {char:sayhi.count(char) for char in set(sayhi)}
 print(charcount) # {'W': 1, 'e': 1, 'H': 1, ' ': 1, 'o': 2, 'r': 1, 'd': 1, 'l': 3} 
 
 
-keys = ["fullname","age","city","country"]
-values = ["Yamon Oo",25,"Mandalay","Myanmar"]
