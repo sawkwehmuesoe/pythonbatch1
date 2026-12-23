@@ -69,7 +69,7 @@ print("\n Error Handling")
 try: 
     with open("files/file7.txt","w") as file:
         file.write("This is Python Batch 1 zoom class. \n")
-except IOError as err:
+except Exception as err: # IOError/Exception , General case
     print(f"An Io Error : {err}")
 finally:
     print("Program Completed")
